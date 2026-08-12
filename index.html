@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Golden Pizza Cafe — Bahal | Order Pizza, Burgers, Momos &amp; More Online</title>
+<meta name="description" content="Golden Pizza Cafe, Bahal (Bhiwani). Fresh pizza, burgers, sandwiches, momos, pasta and shakes. Order online, free delivery up to 5 KM. Call or WhatsApp 7027218194.">
+<link rel="icon" href="assets/logo/logo.png">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- ============ HEADER ============ -->
+<header id="site-header">
+  <div class="container">
+    <a href="#home" class="brand">
+      <img src="assets/logo/logo.png" alt="Golden Pizza Cafe logo">
+      <span class="brand-text">
+        <span class="top">Golden Pizza</span>
+        <span class="bottom">Cafe · Bahal</span>
+      </span>
+    </a>
+
+    <nav class="nav-links" id="nav-links">
+      <a href="#home">Home</a>
+      <a href="#menu">Menu</a>
+      <a href="#offers">Offers</a>
+      <a href="#party">Party Hall</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <div class="header-actions">
+      <a class="icon-btn" href="tel:7027218194" aria-label="Call Golden Pizza Cafe"><i class="fa-solid fa-phone"></i></a>
+      <a class="icon-btn" target="_blank" rel="noopener" href="https://wa.me/917027218194" aria-label="WhatsApp Golden Pizza Cafe"><i class="fa-brands fa-whatsapp"></i></a>
+      <button class="icon-btn" id="cart-btn" aria-label="Open cart">
+        <i class="fa-solid fa-bag-shopping"></i>
+        <span class="cart-count" id="cart-count" style="display:none;">0</span>
+      </button>
+      <button class="menu-toggle" id="menu-toggle" aria-label="Toggle navigation"><i class="fa-solid fa-bars"></i></button>
+    </div>
+  </div>
+</header>
+
+<!-- ============ HERO ============ -->
+<section id="home"></section>
+<section id="hero">
+  <div class="container hero-grid">
+    <div>
+      <div class="hero-badge"><span class="dot"><i class="fa-solid fa-star"></i></span> Rated a local favourite in Bahal</div>
+      <h1>The best <span>pizza experience</span> in Bahal</h1>
+      <p class="hero-sub">Fresh pizza, great taste, fast delivery. Hand-tossed bases, real cheese and toppings you can see — cooked fresh when you order, not before.</p>
+      <div class="hero-cta">
+        <a href="#menu" class="btn btn-primary"><i class="fa-solid fa-utensils"></i> Order now</a>
+        <a href="#menu" class="btn btn-outline"><i class="fa-solid fa-book-open"></i> View menu</a>
+        <a href="https://wa.me/917027218194?text=Hi%20Golden%20Pizza%20Cafe%2C%20I%27d%20like%20to%20order" target="_blank" rel="noopener" class="btn btn-wa"><i class="fa-brands fa-whatsapp"></i> WhatsApp order</a>
+      </div>
+      <div class="hero-stats">
+        <div><strong>59+</strong><span>Menu items</span></div>
+        <div><strong>5 KM</strong><span>Free delivery radius</span></div>
+        <div><strong>9AM–9PM</strong><span>Open all week</span></div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="plate"><img src="assets/gallery/offers-combo.jpg" alt="Golden Pizza Cafe signature pizza"></div>
+      <div class="price-chip"><span class="num">₹59</span><span class="label">Pizza<br>starts from</span></div>
+      <div class="free-del"><i class="fa-solid fa-motorcycle"></i> Free delivery up to 5 KM</div>
+    </div>
+  </div>
+</section>
+
+<div class="torn"></div>
+
+<!-- ============ OFFERS ============ -->
+<section id="offers">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Today's deal</span>
+      <h2>Offers &amp; combos</h2>
+      <p>Straight from our own in-store offer board — nothing here is invented.</p>
+    </div>
+
+    <div class="offer-hero">
+      <div class="copy">
+        <span class="eyebrow">Free with every big order</span>
+        <h3 id="offer-title">Free cold coffee with ice cream</h3>
+        <p id="offer-sub">On every order of ₹200 or more</p>
+        <a href="#menu" class="btn btn-primary">Order ₹200+ now</a>
+      </div>
+      <img src="assets/gallery/offers-combo.jpg" alt="Golden Pizza Cafe offers and combo poster">
+    </div>
+
+    <div class="combo-grid" id="combo-grid"></div>
+
+    <div class="cake-note"><i class="fa-solid fa-cake-candles"></i> Birthday &amp; anniversary cakes available — priced 20% below market rate. Ask us when you order.</div>
+  </div>
+</section>
+
+<!-- ============ MENU ============ -->
+<section id="menu">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Fresh, made to order</span>
+      <h2>Our menu</h2>
+      <p>Everything on one page — search or filter by category, nothing opens a new tab.</p>
+    </div>
+  </div>
+
+  <div class="menu-toolbar">
+    <div class="container">
+      <div class="search-wrap">
+        <i class="fa-solid fa-search"></i>
+        <input type="text" id="search-input" placeholder="Search your favourite food...">
+      </div>
+      <div class="cat-filters" id="cat-filters"></div>
+    </div>
+  </div>
+
+  <div class="container">
+    <p class="menu-count" id="menu-count"></p>
+    <div class="menu-grid" id="menu-grid"></div>
+  </div>
+</section>
+
+<div class="torn"></div>
+
+<!-- ============ PARTY HALL ============ -->
+<section id="party">
+  <div class="container party-grid">
+    <div>
+      <span class="eyebrow" style="color:var(--golden)">Book with us</span>
+      <h2 style="font-family:var(--font-display);font-weight:700;font-size:clamp(1.8rem,3.4vw,2.6rem);margin:6px 0 10px;">Celebrate at our party hall</h2>
+      <p style="color:#c9c2b6;max-width:480px;">Birthdays, anniversaries, cake cutting or a small family get-together — our seating area at the cafe is set up and ready for your celebration.</p>
+      <ul class="party-features">
+        <li><i class="fa-solid fa-cake-candles"></i> Birthday parties</li>
+        <li><i class="fa-solid fa-heart"></i> Anniversary celebration</li>
+        <li><i class="fa-solid fa-champagne-glasses"></i> Cake cutting</li>
+        <li><i class="fa-solid fa-people-roof"></i> Family functions</li>
+        <li><i class="fa-solid fa-calendar-check"></i> Small event sitting area</li>
+      </ul>
+      <div class="party-actions">
+        <a href="https://wa.me/917027218194?text=Hi%2C%20I%27d%20like%20to%20book%20the%20party%20hall%20at%20Golden%20Pizza%20Cafe" target="_blank" rel="noopener" class="btn btn-primary"><i class="fa-solid fa-champagne-glasses"></i> Book party hall</a>
+        <a href="https://wa.me/917027218194" target="_blank" rel="noopener" class="btn btn-outline" style="background:transparent;color:#fff;border-color:rgba(255,255,255,.3);"><i class="fa-brands fa-whatsapp"></i> WhatsApp booking</a>
+        <a href="tel:7027218194" class="btn btn-outline" style="background:transparent;color:#fff;border-color:rgba(255,255,255,.3);"><i class="fa-solid fa-phone"></i> Call now</a>
+      </div>
+    </div>
+    <div class="party-photos">
+      <img src="assets/gallery/interior-1.jpg" alt="Golden Pizza Cafe seating area">
+      <img src="assets/gallery/interior-2.jpg" alt="Golden Pizza Cafe party corner seating">
+      <img src="assets/gallery/interior-3.jpg" alt="Golden Pizza Cafe dining area">
+    </div>
+  </div>
+</section>
+
+<!-- ============ GALLERY ============ -->
+<section id="gallery">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">A look inside</span>
+      <h2>Gallery</h2>
+      <p>Real photos from Golden Pizza Cafe, Bahal.</p>
+    </div>
+    <div class="gallery-masonry" id="gallery-grid">
+      <img src="assets/gallery/interior-1.jpg" alt="Cafe seating">
+      <img src="assets/gallery/interior-3.jpg" alt="Cafe dining area">
+      <img src="assets/gallery/offers-combo.jpg" alt="Combo offer poster">
+      <img src="assets/gallery/interior-2.jpg" alt="Cafe corner seating">
+      <img src="assets/gallery/burger-fries.jpg" alt="Burger and fries promotional graphic">
+      <img src="assets/gallery/flyer-hero.jpg" alt="Golden Pizza Cafe flyer">
+    </div>
+  </div>
+</section>
+
+<!-- ============ INSTAGRAM ============ -->
+<section id="instagram">
+  <div class="container">
+    <div class="section-head center">
+      <span class="eyebrow" style="color:#fff;font-weight:600;">@golden_pizza_bahal</span>
+      <h2>Follow us on Instagram</h2>
+      <p>See our latest food photos, offers and reels.</p>
+    </div>
+    <div class="insta-strip">
+      <img src="assets/gallery/offers-combo.jpg" alt="Instagram preview 1">
+      <img src="assets/gallery/burger-fries.jpg" alt="Instagram preview 2">
+      <img src="assets/gallery/interior-1.jpg" alt="Instagram preview 3">
+      <img src="assets/gallery/party-hall-promo.jpg" alt="Instagram preview 4">
+      <img src="assets/gallery/interior-2.jpg" alt="Instagram preview 5">
+    </div>
+    <a href="https://www.instagram.com/golden_pizza_bahal/" target="_blank" rel="noopener" class="btn btn-dark"><i class="fa-brands fa-instagram"></i> Follow @golden_pizza_bahal</a>
+  </div>
+</section>
+
+<!-- ============ ABOUT + CONTACT ============ -->
+<section id="about">
+  <div class="container about-grid">
+    <div>
+      <span class="eyebrow">Who we are</span>
+      <h2 style="font-family:var(--font-display);font-weight:700;font-size:clamp(1.8rem,3.4vw,2.6rem);margin:6px 0 14px;">About Golden Pizza Cafe</h2>
+      <div class="about-copy">
+        <p>Golden Pizza Cafe is a neighbourhood pizza and cafe point in Bahal, Bhiwani — serving hot, fresh pizza alongside burgers, sandwiches, momos, pasta, shakes and more. Every order is made fresh when you place it.</p>
+        <p>Whether you're ordering a quick snack, planning a birthday celebration, or just craving a cheesy slice, we've got a spot for you — in-store or delivered to your door.</p>
+      </div>
+      <ul class="contact-list" id="contact-list"></ul>
+    </div>
+    <div id="contact">
+      <div class="map-embed">
+        <iframe loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+          src="https://www.google.com/maps?q=Bahal,Bhiwani,Haryana&output=embed"
+          title="Golden Pizza Cafe location map"></iframe>
+      </div>
+      <div style="margin-top:16px;display:flex;gap:12px;flex-wrap:wrap;">
+        <a href="https://maps.app.goo.gl/1PE2WAi36FpqREQa7" target="_blank" rel="noopener" class="btn btn-outline"><i class="fa-solid fa-location-dot"></i> Open in Google Maps</a>
+        <a href="tel:7027218194" class="btn btn-primary"><i class="fa-solid fa-phone"></i> Call to order</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand"><img src="assets/logo/logo.png" alt="Golden Pizza Cafe logo"><span>Golden Pizza Cafe</span></div>
+        <p style="font-size:.88rem;max-width:280px;">Hot, delicious and crispy food in Bahal. Pizza, burgers, momos, pasta and more — order online or visit us.</p>
+        <div class="footer-social" style="margin-top:16px;">
+          <a href="https://www.instagram.com/golden_pizza_bahal/" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="https://wa.me/917027218194" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+          <a href="tel:7027218194" aria-label="Call"><i class="fa-solid fa-phone"></i></a>
+          <a href="mailto:goldenpizzamgmt@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+        </div>
+      </div>
+      <div>
+        <h5>Explore</h5>
+        <ul>
+          <li><a href="#menu">Menu</a></li>
+          <li><a href="#offers">Offers</a></li>
+          <li><a href="#party">Party hall</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>Popular</h5>
+        <ul>
+          <li><a href="#menu" data-cat="pizza">Pizza</a></li>
+          <li><a href="#menu" data-cat="burger">Burger</a></li>
+          <li><a href="#menu" data-cat="momos">Momos</a></li>
+          <li><a href="#menu" data-cat="shake">Shakes</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>Contact</h5>
+        <ul>
+          <li>Pilani Road, Bahal, Bhiwani</li>
+          <li><a href="tel:7027218194">7027218194</a></li>
+          <li><a href="mailto:goldenpizzamgmt@gmail.com">goldenpizzamgmt@gmail.com</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span id="year"></span> Golden Pizza Cafe, Bahal. All rights reserved.</span>
+      <span>Owned by MGMT</span>
+    </div>
+  </div>
+</footer>
+
+<!-- ============ STICKY MOBILE CART BAR ============ -->
+<div id="sticky-cart-bar">
+  <span class="info" id="sticky-cart-info">0 items | ₹0</span>
+  <button id="sticky-cart-btn">View cart</button>
+</div>
+
+<!-- ============ CART DRAWER ============ -->
+<div class="overlay" id="overlay"></div>
+<aside id="cart-drawer">
+  <div class="drawer-head">
+    <h3>Your cart</h3>
+    <button id="close-cart" aria-label="Close cart"><i class="fa-solid fa-xmark"></i></button>
+  </div>
+  <div class="cart-items" id="cart-items"></div>
+  <div class="drawer-foot" id="cart-foot">
+    <div class="sum-row"><span>Food subtotal</span><span id="cart-subtotal">₹0</span></div>
+    <div class="sum-row total"><span>Total</span><span id="cart-total">₹0</span></div>
+    <button class="btn btn-primary btn-block" id="checkout-btn" style="margin-top:10px;">Proceed to checkout</button>
+  </div>
+</aside>
+
+<!-- ============ CHECKOUT MODAL ============ -->
+<div id="checkout-modal">
+  <div class="modal-card">
+    <div class="modal-head">
+      <h3>Checkout</h3>
+      <button id="close-checkout" aria-label="Close checkout"><i class="fa-solid fa-xmark"></i></button>
+    </div>
+    <div class="modal-body">
+
+      <div class="form-grid">
+        <div class="form-field full">
+          <label for="cust-name">Customer name *</label>
+          <input type="text" id="cust-name" placeholder="Your full name">
+          <span class="field-error">Please enter your name</span>
+        </div>
+        <div class="form-field">
+          <label for="cust-mobile">Mobile number *</label>
+          <input type="tel" id="cust-mobile" placeholder="10-digit mobile number" maxlength="10">
+          <span class="field-error">Enter a valid 10-digit number</span>
+        </div>
+        <div class="form-field">
+          <label for="cust-pin">PIN code *</label>
+          <input type="text" id="cust-pin" placeholder="6-digit PIN code" maxlength="6">
+          <span class="field-error">Enter a valid 6-digit PIN</span>
+        </div>
+        <div class="form-field full">
+          <label for="cust-address">Delivery address *</label>
+          <textarea id="cust-address" rows="2" placeholder="House no., street, area"></textarea>
+          <span class="field-error">Please enter your delivery address</span>
+        </div>
+        <div class="form-field full">
+          <label for="cust-landmark">Landmark</label>
+          <input type="text" id="cust-landmark" placeholder="Nearby landmark (optional)">
+        </div>
+      </div>
+
+      <div class="geo-box" id="geo-box">
+        <i class="fa-solid fa-location-crosshairs"></i>
+        <div class="txt">
+          <strong>Calculate delivery distance</strong>
+          <span id="geo-status">Allow location access to calculate delivery distance.</span>
+        </div>
+        <button class="btn btn-outline btn-sm" id="geo-btn">Use my location</button>
+      </div>
+      <div class="geo-result" id="geo-result">
+        <div><strong id="geo-distance">—</strong><span>Delivery distance</span></div>
+        <div><strong id="geo-charge">—</strong><span>Delivery charge</span></div>
+      </div>
+
+      <div class="pay-options">
+        <div class="pay-opt active" data-pay="upi" id="pay-upi">
+          <i class="fa-solid fa-qrcode"></i>
+          <strong>UPI / QR</strong>
+        </div>
+        <div class="pay-opt" data-pay="cod" id="pay-cod">
+          <i class="fa-solid fa-hand-holding-dollar"></i>
+          <strong>Cash on delivery</strong>
+        </div>
+      </div>
+
+      <div class="upi-box show" id="upi-box">
+        <div class="qr" id="qr-holder"></div>
+        <div style="flex:1;">
+          <div style="font-size:.85rem;color:var(--text-soft);">Scan the QR code or pay directly to</div>
+          <div class="upi-id-row">
+            <code id="upi-id-text">vamit3421-3@okaxis</code>
+            <button id="copy-upi"><i class="fa-regular fa-copy"></i> Copy</button>
+          </div>
+          <div style="margin-top:10px;font-weight:700;">Total to pay: <span id="upi-total" style="color:var(--orange-dark);">₹0</span></div>
+          <div style="font-size:.76rem;color:var(--text-soft);margin-top:4px;">We don't verify payment automatically — please screenshot your payment and share it on WhatsApp after paying.</div>
+        </div>
+      </div>
+      <div class="cod-box" id="cod-box">
+        Pay when your order is delivered. Please keep exact change ready if possible.
+      </div>
+
+      <div style="background:var(--white);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin-top:18px;">
+        <div class="sum-row"><span>Food subtotal</span><span id="ck-subtotal">₹0</span></div>
+        <div class="sum-row"><span>Delivery charge</span><span id="ck-delivery">₹0</span></div>
+        <div class="sum-row total"><span>Grand total</span><span id="ck-total">₹0</span></div>
+      </div>
+
+      <button class="btn btn-primary btn-block" id="place-order-btn" style="margin-top:18px;"><i class="fa-brands fa-whatsapp"></i> Place order on WhatsApp</button>
+    </div>
+  </div>
+</div>
+
+<!-- ============ LIGHTBOX ============ -->
+<div id="lightbox">
+  <button class="close-lb" aria-label="Close"><i class="fa-solid fa-xmark"></i></button>
+  <img src="" alt="Gallery image, enlarged">
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+<script src="js/config.js"></script>
+<script src="js/menu-data.js"></script>
+<script src="js/script.js"></script>
+</body>
+</html>
